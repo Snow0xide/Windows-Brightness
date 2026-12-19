@@ -11,7 +11,7 @@
     <Prefer32Bit>false</Prefer32Bit>
     <AssemblyName>WBrightness</AssemblyName>
     <RootNamespace>WBrightness</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Product>WBrightness</Product>
     <AssemblyTitle>WBrightness</AssemblyTitle>

@@ -10,7 +10,7 @@ every screen gets a black, click-through window on top of everything, and the sl
 Run `WBrightness.exe`. There is nothing to install: it needs Windows 11, or Windows 10 version 1903 or later.
 
 - **Click the sun in the tray** to open the widget. Pick a screen and move the slider (the mouse wheel and arrow keys work too). Press Esc or click elsewhere to close it.
-- **Right-click the sun** to set every screen back to 100% (*Riporta tutti gli schermi al 100%*), start with Windows (*Avvia con Windows*) or quit (*Esci*). The interface is in Italian.
+- **Right-click the sun** for *Set all screens to 100%*, *Start with Windows* and *Exit*.
 - Windows 11 hides new icons behind the `^` arrow: drag the sun onto the taskbar to keep it visible. Running the exe again while it is already active also opens the widget.
 
 The brightness of each screen is remembered. The minimum is 10%, so you never end up in complete darkness. When you quit, the screens go back to normal.

@@ -10,7 +10,7 @@ sopra a ogni schermo c'è una finestra nera, attraversabile dal mouse, e lo slid
 Avvia `WBrightness.exe`. Non c'è niente da installare: serve Windows 11, oppure Windows 10 dalla versione 1903.
 
 - **Click sul sole nella tray**: apre il widget. Scegli lo schermo e muovi lo slider (anche con rotella e frecce). Esc o un click altrove lo chiudono.
-- **Tasto destro sul sole**: *Riporta tutti gli schermi al 100%*, *Avvia con Windows*, *Esci*.
+- **Tasto destro sul sole**: riporta tutti gli schermi al 100% (*Set all screens to 100%*), avvio con Windows (*Start with Windows*), chiusura (*Exit*). L'interfaccia è in inglese.
 - Windows 11 nasconde le icone nuove dietro la freccetta `^`: trascina il sole sulla barra per averlo sempre visibile. Anche riavviare l'exe mentre è già attivo apre il widget.
 
 La luminosità di ogni schermo viene ricordata. Il minimo è 10%, per non restare mai al buio completo. Uscendo, gli schermi tornano normali.

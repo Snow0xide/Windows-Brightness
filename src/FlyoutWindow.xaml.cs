@@ -144,7 +144,7 @@ internal partial class FlyoutWindow : Window
         if (Selected is not { } tile) return;
         var m = tile.Monitor;
         MonitorName.Text = m.Name;
-        MonitorDetails.Text = $"Schermo {m.Number} · {m.Bounds.Width} × {m.Bounds.Height}" + (m.IsPrimary ? " · Principale" : "");
+        MonitorDetails.Text = $"Screen {m.Number} · {m.Bounds.Width} × {m.Bounds.Height}" + (m.IsPrimary ? " · Primary" : "");
         Percent.Text = tile.Percent;
         _updating = true;
         Slider.Value = tile.Brightness;
@@ -321,7 +321,7 @@ internal sealed class MonitorTile : INotifyPropertyChanged
     }
 
     public string Percent => _brightness + "%";
-    public string AccessibleName => $"Schermo {Number}, {Monitor.Name}, {Percent}";
+    public string AccessibleName => $"Screen {Number}, {Monitor.Name}, {Percent}";
 
     public event PropertyChangedEventHandler? PropertyChanged;
 }

@@ -119,12 +119,12 @@
 
     <Border x:Name="Frame" BorderBrush="{DynamicResource BorderLine}">
         <StackPanel Margin="16,14,16,12">
-            <TextBlock Text="Luminosità" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,12" />
+            <TextBlock Text="Brightness" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,12" />
 
             <ListBox x:Name="Map" HorizontalAlignment="Center" Background="Transparent" BorderThickness="0" Padding="0"
                      ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Disabled"
                      SelectionMode="Single" ItemContainerStyle="{StaticResource MonitorTile}"
-                     AutomationProperties.Name="Schermi" SelectionChanged="OnMonitorSelected">
+                     AutomationProperties.Name="Screens" SelectionChanged="OnMonitorSelected">
                 <ListBox.Template>
                     <ControlTemplate TargetType="ListBox">
                         <ItemsPresenter />
@@ -150,7 +150,7 @@
                 <TextBlock Style="{StaticResource Glyph}" Text="&#xE706;" />
                 <local:DragSlider x:Name="Slider" Grid.Column="1" Margin="10,0,4,0"
                                   SmallChange="1" LargeChange="10"
-                                  AutomationProperties.Name="Luminosità" ValueChanged="OnSliderChanged" />
+                                  AutomationProperties.Name="Brightness" ValueChanged="OnSliderChanged" />
                 <TextBlock x:Name="Percent" Grid.Column="2" FontSize="14" TextAlignment="Right" VerticalAlignment="Center" />
             </Grid>
         </StackPanel>

@@ -27,7 +27,7 @@ internal static class Program
         Connect(app, controller, tray, flyout);
 
         if (Settings.TakeFirstRun())
-            tray.ShowMessage("WBrightness è attivo", "Clicca sul sole nella barra delle applicazioni per regolare la luminosità degli schermi.");
+            tray.ShowMessage("WBrightness is running", "Click the sun in the taskbar to adjust the brightness of your screens.");
 
         app.Run();
         GC.KeepAlive(mutex);

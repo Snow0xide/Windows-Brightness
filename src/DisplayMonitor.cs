@@ -111,7 +111,7 @@ internal sealed class DisplayMonitor
                 GdiName = source.viewGdiDeviceName,
                 Path = target.monitorDevicePath,
                 Name = !string.IsNullOrWhiteSpace(target.monitorFriendlyDeviceName) ? target.monitorFriendlyDeviceName.Trim()
-                    : IsBuiltIn(target.outputTechnology) ? "Schermo integrato"
+                    : IsBuiltIn(target.outputTechnology) ? "Built-in display"
                     : "Monitor",
             });
         }

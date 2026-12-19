@@ -147,12 +147,12 @@ internal sealed class TrayIcon : IDisposable
     {
         bool startup = Settings.StartWithWindows;
         IntPtr menu = CreatePopupMenu();
-        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandOpen), "Regola luminosità");
-        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandReset), "Riporta tutti gli schermi al 100%");
+        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandOpen), "Adjust brightness");
+        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandReset), "Set all screens to 100%");
         AppendMenuW(menu, MF_SEPARATOR, UIntPtr.Zero, null);
-        AppendMenuW(menu, MF_STRING | (startup ? MF_CHECKED : 0), new UIntPtr(CommandStartup), "Avvia con Windows");
+        AppendMenuW(menu, MF_STRING | (startup ? MF_CHECKED : 0), new UIntPtr(CommandStartup), "Start with Windows");
         AppendMenuW(menu, MF_SEPARATOR, UIntPtr.Zero, null);
-        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandExit), "Esci");
+        AppendMenuW(menu, MF_STRING, new UIntPtr(CommandExit), "Exit");
 
         uint command = 0;
         for (int attempt = 0; attempt < 3; attempt++)
